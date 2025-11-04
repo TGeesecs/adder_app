@@ -11,6 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: true,
       title: 'GitHub Team Work',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
@@ -89,6 +90,7 @@ class _MyHomePageState extends State<MyHomePage> {
                 decoration: InputDecoration(
                   hintText: "Input a number",
                   border: OutlineInputBorder(),
+                  labelText: 'Enter first number',
                 ),
               ),
             ),
@@ -98,6 +100,7 @@ class _MyHomePageState extends State<MyHomePage> {
                 decoration: InputDecoration(
                   hintText: "Input a number",
                   border: OutlineInputBorder(),
+                  labelText: 'Enter second number',
                 ),
                 keyboardType: TextInputType.number,
               ),
