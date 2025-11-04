@@ -66,7 +66,7 @@ class _MyHomePageState extends State<MyHomePage> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text(widget.title),
+        title: Text('My Adder'),
       ),
       body: Center(
         // Center is a layout widget. It takes a single child and positions it
@@ -87,6 +87,7 @@ class _MyHomePageState extends State<MyHomePage> {
               child: TextField(controller: _controller_1,
                 keyboardType: TextInputType.number,
                 decoration: InputDecoration(
+                  hintText: "Input a number",
                   border: OutlineInputBorder(),
                 ),
               ),
@@ -95,6 +96,7 @@ class _MyHomePageState extends State<MyHomePage> {
               flex : 2,
               child: TextField(controller: _controller_2,
                 decoration: InputDecoration(
+                  hintText: "Input a number",
                   border: OutlineInputBorder(),
                 ),
                 keyboardType: TextInputType.number,
