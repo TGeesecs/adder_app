@@ -88,7 +88,7 @@ class _MyHomePageState extends State<MyHomePage> {
               child: TextField(controller: _controller_1,
                 keyboardType: TextInputType.number,
                 decoration: InputDecoration(
-                  hintText: "Input a number",
+                  hintText: "Please Input a number",
                   border: OutlineInputBorder(),
                   labelText: 'Enter first number',
                 ),
@@ -98,7 +98,7 @@ class _MyHomePageState extends State<MyHomePage> {
               flex : 2,
               child: TextField(controller: _controller_2,
                 decoration: InputDecoration(
-                  hintText: "Input a number",
+                  hintText: "Please Input number",
                   border: OutlineInputBorder(),
                   labelText: 'Enter second number',
                 ),
